@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Santa | Give someone an AI-powered solution</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff6da;color:#184c40;font-family:Arial,Helvetica,sans-serif}
+:root{--pine:#174b3f;--cream:#fff8de;--red:#ae2838;--gold:#f3bc57;--ink:#273e32}
+.poster{position:relative;width:1500px;height:880px;overflow:hidden;background:
+radial-gradient(ellipse at 78% 21%,#ffe5a3 0,transparent 42%),
+radial-gradient(ellipse at 91% 40%,#f7b78277 0,transparent 43%),
+linear-gradient(150deg,#fff3c0 2%,#fff8df 65%);padding:56px 72px 0;isolation:isolate}
+.poster:before{content:"";position:absolute;inset:20px;border:2px solid #385e4650;border-radius:24px;z-index:-1}
+.hero{height:540px;display:grid;grid-template-columns:57% 43%;position:relative;align-items:center}
+.hero-copy{align-self:start;padding-top:8px;position:relative;z-index:2}
+.hero-copy h1{margin:2px 0 18px;font-family:Georgia, 'Times New Roman', serif;font-weight:800;line-height:.91;font-size:156px;letter-spacing:-10px;color:var(--pine)}
+.hero-copy h1 em{color:#af2539;font-weight:700;display:block;margin-top:-6px;letter-spacing:-11px;font-size:150px;transform:rotate(-4deg);transform-origin:left center}
+.hero-copy h2{margin:32px 0 16px;max-width:790px;font-family:Georgia, 'Times New Roman', serif;letter-spacing:-1.6px;color:var(--pine);font-size:49px;line-height:1.02}
+.hero-copy p{font-size:23px;max-width:686px;font-weight:500;line-height:1.4;margin:0;color:var(--ink)}
+.by{margin-top:21px;font-size:22px;font-weight:700;color:var(--red)}
+.hero-visual{position:absolute;left:56%;top:-54px;width:45%;height:590px;display:grid;place-items:center;z-index:1}
+.hero-visual img{height:100%;width:100%;object-fit:contain;filter:drop-shadow(4px 16px 10px #9f69394a);transform:rotate(2deg)}
+.star{position:absolute;font:normal 34px Georgia,serif;z-index:0;color:#a92b3a}
+.s1{top:63px;right:538px;color:#b67521;font-size:40px}.s2{top:28px;right:62px}.s3{top:270px;right:14px;color:#1b604a}.s4{top:369px;right:560px;color:#b67521;font-size:23px}
+.steps{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border:2px solid #d4ad61;border-radius:18px;background:#fff9e6d9;padding:16px 16px 13px;box-shadow:0 6px 24px #98612118;height:223px}
+.step{display:grid;grid-template-rows:123px auto;place-items:center;text-align:center;position:relative;padding:0 8px}
+.step:not(:last-child){border-right:1px solid #dbc897}
+.step:not(:last-child):after{content:'→';position:absolute;right:-13px;top:60px;font-size:27px;line-height:30px;font-weight:700;background:#fff9e6;color:#ac293b;padding:0 3px;z-index:1}
+.step img{width:130px;height:126px;object-fit:contain;filter:drop-shadow(0 5px 3px #bd935c44)}
+.step h3{font-size:25px;font-weight:800;color:#184c40;line-height:1.1;margin:7px 0 0;max-width:250px;text-wrap:balance}
+.footer-line{position:absolute;bottom:25px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:17px;color:#49604a;font-weight:600;letter-spacing:.2px}
+</style>
+</head>
+<body>
+<main class="poster" aria-label="Vibe Santa">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Vibe <em>Santa</em></h1>
+      <h2>Give someone an<br>AI-powered solution.</h2>
+      <p>Make a useful gift for a person, a family or a small business. No coding experience required.</p>
+      <div class="by">Created by Adrian Dunkley</div>
+    </div>
+    <div class="hero-visual"><img src="santa-cutout.webp" alt="A knitted Santa holding a scroll and a wrapped gift"></div>
+    <span class="star s1" aria-hidden="true">✦</span><span class="star s2" aria-hidden="true">✧</span><span class="star s3" aria-hidden="true">✦</span><span class="star s4" aria-hidden="true">✧</span>
+  </section>
+  <section class="steps" aria-label="Four steps to becoming Vibe Santa">
+    <div class="step"><img src="letter.webp" alt=""><h3>Choose someone<br>to help</h3></div>
+    <div class="step"><img src="reindeer.webp" alt=""><h3>Find a<br>real problem</h3></div>
+    <div class="step"><img src="builder.webp" alt=""><h3>Build with AI</h3></div>
+    <div class="step"><img src="gift.webp" alt=""><h3>Test it.<br>Gift it.</h3></div>
+  </section>
+  <div class="footer-line"><span>Caribbean AI Association</span><span>caribbeanaiassociation.com/vibe-santa</span></div>
+</main>
+</body>
+</html>

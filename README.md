@@ -13,10 +13,16 @@ Give someone something useful this Christmas. Use AI to help an individual, fami
 | What you want to do | Open this |
 |---|---|
 | Organise a Vibe Santa event, solo or with a group | [The setup and delivery guide](GUIDE.md) |
-| Turn a vague wish into a useful, well-scoped idea | [AI skills and prompt pack](ai/) |
+| Turn a vague wish into a useful, well-scoped idea | [AI skills and prompt pack](ai/README.md) |
 | Build and refine your gift using an AI assistant | [Reusable Vibe Santa skill](ai/vibe-santa/SKILL.md) |
-| Develop a dependable solution and protect its users | [Engineering, testing and security resources](engineering/) |
+| Develop a dependable solution and protect its users | [Engineering, testing and security resources](engineering/README.md) |
 | Share the initiative | [Download the Vibe Santa poster](images/poster.png) |
+
+## Choose an AI tool
+
+[ChatGPT](ai/prompts/chatgpt.md) · [Google Gemini](ai/prompts/gemini.md) · [Claude](ai/prompts/claude.md) · [Google Cloud / Gemini API](ai/prompts/google-cloud.md) · [Other AI tools](ai/vibe-santa/references/prompt-library.md)
+
+[Download the portable Vibe Santa skill](ai/vibe-santa-skill.zip) or copy its [SKILL.md](ai/vibe-santa/SKILL.md) instructions into your preferred AI assistant.
 
 ## How it works
 
