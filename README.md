@@ -6,7 +6,9 @@
 
 Give someone something useful this Christmas. Use AI to help an individual, family, community group or small business solve a real problem. Your gift might be a spreadsheet that saves time, an assistant that answers routine questions, an automated workflow, a dashboard, a document template or a small application. No coding is required if a simpler solution works.
 
-**[Make a wish or learn about the CAIA initiative](https://caribbeanaiassociation.com/vibe-santa/)** · **[Run your own Vibe Santa](GUIDE.md)**
+**[Visit the Vibe Santa guide for gift ideas, prompts and safety guidance](https://caribbeanaiassociation.com/vibe-santa/)** · **[Run your own Vibe Santa](GUIDE.md)**
+
+**[Christmas safety checklist and review-before-use guidance](SAFETY.md)** · **[120 AI gift ideas](AI-GIFT-IDEAS.md)**
 
 ## Start here
 
@@ -14,7 +16,9 @@ Give someone something useful this Christmas. Use AI to help an individual, fami
 |---|---|
 | Organise a Vibe Santa event, solo or with a group | [The setup and delivery guide](GUIDE.md) |
 | Turn a vague wish into a useful, well-scoped idea | [AI skills and prompt pack](ai/README.md) |
-| Build and refine your gift using an AI assistant | [Reusable Vibe Santa skill](ai/vibe-santa/SKILL.md) |
+| Build and refine your gift using an AI assistant | [Build your own skill safely](SAFETY.md#build-your-own-skill-with-ai) · [Reusable Vibe Santa skill](ai/vibe-santa/SKILL.md) |
+| Find something to give | [120 AI gift ideas with prompt starters](AI-GIFT-IDEAS.md) ([JSON catalogue](ai-gift-catalog.json)) |
+| Review repositories, skills and other resources before use | [Safety guidance](SAFETY.md#before-you-use-any-repository-ai-skill-or-prompt) |
 | Develop a dependable solution and protect its users | [Engineering, testing and security resources](engineering/README.md) |
 | Share the initiative | [Download the Vibe Santa poster](images/poster.png) |
 
@@ -22,7 +26,7 @@ Give someone something useful this Christmas. Use AI to help an individual, fami
 
 [ChatGPT](ai/prompts/chatgpt.md) · [Google Gemini](ai/prompts/gemini.md) · [Claude](ai/prompts/claude.md) · [Google Cloud / Gemini API](ai/prompts/google-cloud.md) · [Other AI tools](ai/vibe-santa/references/prompt-library.md)
 
-[Download the portable Vibe Santa skill](ai/vibe-santa-skill.zip) or copy its [SKILL.md](ai/vibe-santa/SKILL.md) instructions into your preferred AI assistant.
+You can [build your own skill with AI](SAFETY.md#build-your-own-skill-with-ai) or review the [portable Vibe Santa skill](ai/vibe-santa-skill.zip) and its [SKILL.md](ai/vibe-santa/SKILL.md). Read and test the instructions, code, dependencies and permissions before importing or using any skill.
 
 ## How it works
 
@@ -33,6 +37,8 @@ Give someone something useful this Christmas. Use AI to help an individual, fami
 5. **Give the gift.** Teach the recipient how to use it, document limitations, transfer access securely and agree on support. Let them decide whether to accept or share it.
 
 ## What can you make?
+
+Browse the [complete catalogue of 120 ideas](AI-GIFT-IDEAS.md), including creative, physical, digital and practical gifts. Each idea includes a starting prompt and a safety tip.
 
 | Recipient | Real problem | Possible gift |
 |---|---|---|
