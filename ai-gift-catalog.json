@@ -1,0 +1,1298 @@
+{
+  "title": "120 AI gift ideas",
+  "updated": "2026-12-22",
+  "intro": "Build a gift with AI that solves a problem, saves effort or celebrates someone. Use their interests and real needs as your starting point. Choose a small project, review what AI creates and give the recipient control.",
+  "safety_checklist": [
+    "Ask before uploading personal information, photos or recordings. Use dummy data for development; avoid passwords, payment data, private files and children's personal data.",
+    "Store data securely. Prefer local-only and offline tools; if hosted, use authentication, least-privilege access, encryption and a way to delete data. Never place API keys in client code.",
+    "Use original or licensed content. Get permission for likenesses, photos and voices. Check tool terms and licences; do not impersonate people or copy copyrighted material.",
+    "Test with harmless sample data, check outputs, fix security problems and review permissions before sharing. For hosted software, follow secure-development guidelines and test only systems you own or have explicit written permission to test.",
+    "Do not present a gift as a professional medical, legal, financial or safety-critical product. For physical projects, verify measurements, design, materials, safe use and the intended load. Avoid safety-critical replacement parts.",
+    "Hand over instructions, any operating costs, limitations, and a way to disable or remove a tool. Keep autonomous actions off by default; review and consent before external actions.",
+    "Before using a third-party repository or skill, review its provenance, licence, maintenance, open security issues, code, dependencies and requested permissions. Never execute unreviewed instructions or install scripts, grant unnecessary access, or place secrets in prompts. Treat unknown skill instructions as untrusted. A popular repository or clean scan is not proof of safety."
+  ],
+  "ideas": [
+    {
+      "id": 1,
+      "title": "Custom sticker sheet",
+      "category": "Art & keepsakes",
+      "description": "Design a sheet of original stickers based on their hobbies, favourite sayings or pets.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design 12 original die-cut stickers around [hobby], with a consistent palette and transparent backgrounds.",
+      "safety": "Use original art or imagery you have permission to use."
+    },
+    {
+      "id": 2,
+      "title": "Personalised greeting cards",
+      "category": "Art & keepsakes",
+      "description": "Make a set of illustrated cards for occasions they celebrate.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design a folded card for [occasion] with my personal message and blank space for a handwritten note.",
+      "safety": "Check names, dates and spelling before printing."
+    },
+    {
+      "id": 3,
+      "title": "Pet portrait",
+      "category": "Art & keepsakes",
+      "description": "Create an illustrated portrait of their pet in a style that suits their home.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Turn my authorised pet photo into an original framed illustration in [style]. Keep its distinctive markings.",
+      "safety": "Get permission for photos that show other people."
+    },
+    {
+      "id": 4,
+      "title": "Family calendar",
+      "category": "Art & keepsakes",
+      "description": "Design a printable calendar with family milestones and their own artwork.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create a 12-month calendar with space for events, family milestones and illustrated monthly scenes.",
+      "safety": "Keep birthdays and private details off shared public links."
+    },
+    {
+      "id": 5,
+      "title": "Custom wrapping paper",
+      "category": "Art & keepsakes",
+      "description": "Generate repeatable patterns from their hobbies or initials.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create a seamless original pattern inspired by [hobby] with a two-colour palette.",
+      "safety": "Avoid copyrighted characters, logos and signatures."
+    },
+    {
+      "id": 6,
+      "title": "Personalised photo book",
+      "category": "Art & keepsakes",
+      "description": "Arrange meaningful, approved photos into a printed keepsake with captions.",
+      "format": "Print",
+      "effort": "Project",
+      "prompt": "Arrange these approved photos chronologically; suggest short factual captions and a cover.",
+      "safety": "Do not upload private images without permission."
+    },
+    {
+      "id": 7,
+      "title": "Map of favourite memories",
+      "category": "Art & keepsakes",
+      "description": "Illustrate meaningful places in a decorative map rather than tracking anyone.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Illustrate these general locations in a memory map with short captions and a legend.",
+      "safety": "Avoid publishing home addresses or routine locations."
+    },
+    {
+      "id": 8,
+      "title": "Custom mug artwork",
+      "category": "Art & keepsakes",
+      "description": "Design an original illustration or personal joke for a printable mug wrap.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create a wraparound print design at [printer dimensions] featuring [personal interest].",
+      "safety": "Preview at full size and respect artwork licences."
+    },
+    {
+      "id": 9,
+      "title": "Handwritten-note stationery",
+      "category": "Art & keepsakes",
+      "description": "Design a unique letterhead and envelope pattern for someone who loves writing.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Make coordinated note cards and letterhead with an original motif and a generous writing area.",
+      "safety": "Do not imitate another person's signature."
+    },
+    {
+      "id": 10,
+      "title": "Family recipe cards",
+      "category": "Art & keepsakes",
+      "description": "Turn family-approved recipes into a coordinated illustrated card set.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Format these recipes into cards with clear measurements and consistent layout, preserving every ingredient.",
+      "safety": "Have the recipe owner verify ingredients and allergy information."
+    },
+    {
+      "id": 11,
+      "title": "Original Christmas song",
+      "category": "Music, audio & video",
+      "description": "Write heartfelt lyrics and generate a new melody for someone special.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Write an original 90-second festive song about [recipient's interests] with a memorable chorus and no artist imitation.",
+      "safety": "Use original or licensed lyrics and a non-impersonating voice."
+    },
+    {
+      "id": 12,
+      "title": "Personalised birthday anthem",
+      "category": "Music, audio & video",
+      "description": "Create an upbeat song about their achievements and favourite memories.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Create clean original lyrics celebrating [approved milestones] in a joyful [genre].",
+      "safety": "Check that all personal references are welcome."
+    },
+    {
+      "id": 13,
+      "title": "Original lullaby",
+      "category": "Music, audio & video",
+      "description": "Make a gentle instrumental or original sung melody for the family.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Compose a quiet original bedtime tune with a simple recurring melody and no sudden loud sounds.",
+      "safety": "Avoid uploading a child's identifiable voice."
+    },
+    {
+      "id": 14,
+      "title": "Family audio postcards",
+      "category": "Music, audio & video",
+      "description": "Collect consented recordings from relatives and assemble short audio messages.",
+      "format": "Audio",
+      "effort": "Project",
+      "prompt": "Arrange these approved recordings into a warm audio postcard with soft original music and clear dialogue.",
+      "safety": "Get each speaker's permission to record and share."
+    },
+    {
+      "id": 15,
+      "title": "Spoken-word tribute",
+      "category": "Music, audio & video",
+      "description": "Write and record a short poem about someone's impact.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Draft an original spoken-word poem using my notes about [person's qualities]; keep it genuine and concise.",
+      "safety": "Use your own voice or a licensed synthetic voice."
+    },
+    {
+      "id": 16,
+      "title": "Favourite-memory mini-film",
+      "category": "Music, audio & video",
+      "description": "Turn agreed photos or footage into a short narrative film.",
+      "format": "Video",
+      "effort": "Project",
+      "prompt": "Storyboard a 60-second film from these approved images using a gentle beginning, middle and ending.",
+      "safety": "Obtain permission for images, music and publication."
+    },
+    {
+      "id": 17,
+      "title": "Personalised podcast episode",
+      "category": "Music, audio & video",
+      "description": "Make a private one-off episode about their interests or favourite subject.",
+      "format": "Audio",
+      "effort": "Project",
+      "prompt": "Script a five-minute original podcast exploring [interest], separating factual claims from personal commentary.",
+      "safety": "Verify facts and do not imitate a real broadcaster."
+    },
+    {
+      "id": 18,
+      "title": "Custom soundscape",
+      "category": "Music, audio & video",
+      "description": "Create an original relaxation soundscape inspired by a favourite place.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Design a ten-minute natural soundscape inspired by [place] with smooth loops and moderate volume.",
+      "safety": "Do not claim treatment or medical effects."
+    },
+    {
+      "id": 19,
+      "title": "Musical scavenger hunt",
+      "category": "Music, audio & video",
+      "description": "Create sound clues leading someone through safe household locations.",
+      "format": "Audio",
+      "effort": "Project",
+      "prompt": "Write six short original musical riddles for a home treasure hunt using these approved locations.",
+      "safety": "Avoid hidden items near hazards or private belongings."
+    },
+    {
+      "id": 20,
+      "title": "Animated holiday message",
+      "category": "Music, audio & video",
+      "description": "Generate a playful short animation featuring original characters and greetings.",
+      "format": "Video",
+      "effort": "Quick",
+      "prompt": "Storyboard a 15-second original festive animation acknowledging [person] and ending with my greeting.",
+      "safety": "Avoid recognisable characters, unapproved faces and voice cloning."
+    },
+    {
+      "id": 21,
+      "title": "Illustrated storybook",
+      "category": "Stories, games & learning",
+      "description": "Make a personalised picture book around a favourite interest or lesson.",
+      "format": "Book",
+      "effort": "Quick",
+      "prompt": "Write a 10-page age-appropriate original story about [interest], with illustration prompts and a hopeful ending.",
+      "safety": "Use fictional characters or parent-approved details."
+    },
+    {
+      "id": 22,
+      "title": "Custom crossword",
+      "category": "Stories, games & learning",
+      "description": "Create a printable puzzle using their passions and favourite shared memories.",
+      "format": "Puzzle",
+      "effort": "Quick",
+      "prompt": "Build a checked crossword with 15 themed answers, clear clues and a separate solution sheet.",
+      "safety": "Avoid clues based on private or embarrassing information."
+    },
+    {
+      "id": 23,
+      "title": "Personalised trivia game",
+      "category": "Stories, games & learning",
+      "description": "Make a quiz about their interests with verified answers and explanations.",
+      "format": "Game",
+      "effort": "Quick",
+      "prompt": "Make a 25-question quiz about [subject] with difficulty levels, answers and sources.",
+      "safety": "Check factual answers independently before gifting."
+    },
+    {
+      "id": 24,
+      "title": "Family board game",
+      "category": "Stories, games & learning",
+      "description": "Develop original rules, printable cards and pieces for a family game.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Design an original 20-minute tabletop game for [ages and players] with printable rules and cards.",
+      "safety": "Test for fairness and avoid small pieces for young children."
+    },
+    {
+      "id": 25,
+      "title": "Language practice partner",
+      "category": "Stories, games & learning",
+      "description": "Create simple conversational practice around a recipient's learning goals.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build an offline-first beginner practice tool for [language] with everyday dialogues and correction tips.",
+      "safety": "Ask fluent speakers to verify translations and pronunciations."
+    },
+    {
+      "id": 26,
+      "title": "Multiplication puzzle adventure",
+      "category": "Stories, games & learning",
+      "description": "Make a maths game that turns practice into short original adventures.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Build a playful level-based multiplication game with worked hints and editable difficulty.",
+      "safety": "Use no child accounts or tracking by default."
+    },
+    {
+      "id": 27,
+      "title": "History timeline cards",
+      "category": "Stories, games & learning",
+      "description": "Turn a favourite era or local history topic into illustrated study cards.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create chronological cards about [topic]; cite reliable references and flag uncertain dates.",
+      "safety": "Check the historical claims and image permissions."
+    },
+    {
+      "id": 28,
+      "title": "Personalised detective mystery",
+      "category": "Stories, games & learning",
+      "description": "Design a fictional mystery night for friends with handouts and clues.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Write a family-friendly fictional mystery with a fair clue trail and answer key.",
+      "safety": "Do not base suspicious or criminal roles on real people without consent."
+    },
+    {
+      "id": 29,
+      "title": "Reading companion",
+      "category": "Stories, games & learning",
+      "description": "Create a tool that tracks reading goals and suggests discussion questions.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a private reading journal with editable goals, notes and open-ended book club questions.",
+      "safety": "Avoid reproducing copyrighted books or collecting browsing history."
+    },
+    {
+      "id": 30,
+      "title": "Original escape-room challenge",
+      "category": "Stories, games & learning",
+      "description": "Make paper or browser-based puzzles for a fun home challenge.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Design an original six-puzzle escape-room game with hints and a printable solution key.",
+      "safety": "Never physically lock anyone in or require unsafe actions."
+    },
+    {
+      "id": 31,
+      "title": "Christmas tree visualiser",
+      "category": "Home & celebrations",
+      "description": "Preview arrangements of decorations, colours and ornaments before moving them.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a drag-and-drop tree layout tool using a generic tree image and my ornament list.",
+      "safety": "Keep real home interior photos private."
+    },
+    {
+      "id": 32,
+      "title": "Holiday seating planner",
+      "category": "Home & celebrations",
+      "description": "Arrange seating for a celebration around table shape and preferences.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Build an editable seating chart with table sizes and user-entered preferences.",
+      "safety": "Do not infer relationships or publish guest details."
+    },
+    {
+      "id": 33,
+      "title": "Party playlist planner",
+      "category": "Home & celebrations",
+      "description": "Create a themed listening plan from songs they already like.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Suggest a two-hour playlist arc for [occasion] using legally available tracks without reproducing lyrics.",
+      "safety": "Use licensed playback sources; respect music rights."
+    },
+    {
+      "id": 34,
+      "title": "Digital invitation",
+      "category": "Home & celebrations",
+      "description": "Create a festive invitation with editable event details and an RSVP option.",
+      "format": "Digital",
+      "effort": "Quick",
+      "prompt": "Design an accessible invitation with date, event details and a private RSVP method.",
+      "safety": "Share addresses only with invited guests; minimise RSVP data."
+    },
+    {
+      "id": 35,
+      "title": "Family chore wheel",
+      "category": "Home & celebrations",
+      "description": "Create an editable rota that shares household jobs fairly.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Make a printable and digital chore wheel with adjustable tasks, availability and rest days.",
+      "safety": "Agree tasks with household members; do not monitor them."
+    },
+    {
+      "id": 36,
+      "title": "Decluttering map",
+      "category": "Home & celebrations",
+      "description": "Design a room-by-room checklist for an adult's organisation goals.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Create a manageable plan for [room type] with keep, donate, repair and recycle categories.",
+      "safety": "Let the recipient decide what to discard."
+    },
+    {
+      "id": 37,
+      "title": "Decor makeover mock-ups",
+      "category": "Home & celebrations",
+      "description": "Mock up multiple decor concepts using their stated tastes and budget.",
+      "format": "Digital",
+      "effort": "Quick",
+      "prompt": "Generate three original room styling concepts with a materials list and low-cost alternatives.",
+      "safety": "Do not treat generated visuals as structural or electrical advice."
+    },
+    {
+      "id": 38,
+      "title": "Holiday hosting run sheet",
+      "category": "Home & celebrations",
+      "description": "Give a host an editable sequence of setup, welcome and meal-service tasks.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Make a timed, editable hosting plan based on mealtimes and helper availability.",
+      "safety": "Allow buffer time and verify practical constraints."
+    },
+    {
+      "id": 39,
+      "title": "Personal packing station labels",
+      "category": "Home & celebrations",
+      "description": "Design readable labels and storage categories tailored to how they organise.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create consistent large labels for [storage categories] with clear iconography.",
+      "safety": "Use labels that avoid exposing private contents."
+    },
+    {
+      "id": 40,
+      "title": "Family celebration planner",
+      "category": "Home & celebrations",
+      "description": "Build a shared checklist for decorations, invitations and contributions.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create an event checklist with assigned tasks, optional reminders and no public sharing.",
+      "safety": "Use voluntary participation and private sharing."
+    },
+    {
+      "id": 41,
+      "title": "Named Christmas ornament",
+      "category": "3D print & physical fixes",
+      "description": "Design a custom lightweight decorative ornament with their name or motif.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Generate a simple parametric ornament model with my text and a hanging loop in millimetres.",
+      "safety": "Check dimensions, material and hanging strength before use."
+    },
+    {
+      "id": 42,
+      "title": "Photo lithophane",
+      "category": "3D print & physical fixes",
+      "description": "Turn an approved photo into a decorative light-transmitting print.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Convert this consented photo into a printable lithophane and provide dimensions and preview steps.",
+      "safety": "Use a cool, commercially rated light source, never an open flame."
+    },
+    {
+      "id": 43,
+      "title": "Desk cable organiser",
+      "category": "3D print & physical fixes",
+      "description": "Design clips or a tray that keeps loose charging cables tidy.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Create a rounded cable tray from measured cable diameters and desk dimensions.",
+      "safety": "Do not modify electrical wiring or cover heat vents."
+    },
+    {
+      "id": 44,
+      "title": "Drawer divider",
+      "category": "3D print & physical fixes",
+      "description": "Generate modular dividers fitted to a drawer's measured dimensions.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Make a parametric drawer divider with adjustable lengths and clearance for printing.",
+      "safety": "Test the fit and smooth any sharp edges."
+    },
+    {
+      "id": 45,
+      "title": "Phone display stand",
+      "category": "3D print & physical fixes",
+      "description": "Design a simple desktop cradle sized for their phone and case.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Model a stable desk phone stand matching [dimensions] with cable clearance.",
+      "safety": "Check stability and avoid obstructing charging ventilation."
+    },
+    {
+      "id": 46,
+      "title": "Replacement decorative knob",
+      "category": "3D print & physical fixes",
+      "description": "Recreate a missing non-load-bearing cupboard knob or harmless decorative handle.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Model a rounded decorative knob from measured dimensions and existing mounting details.",
+      "safety": "Do not use printed parts for doors, appliances or other safety-critical mechanisms."
+    },
+    {
+      "id": 47,
+      "title": "Custom plant marker",
+      "category": "3D print & physical fixes",
+      "description": "Make readable plant tags that match their garden layout.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Create durable, rounded plant labels with editable names and space for dates.",
+      "safety": "Choose appropriate materials and check edges."
+    },
+    {
+      "id": 48,
+      "title": "Board-game piece organiser",
+      "category": "3D print & physical fixes",
+      "description": "Make custom removable trays sized to an existing box's loose components.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Design stackable trays from accurate box and component measurements, with finger cutouts.",
+      "safety": "Avoid copying proprietary game art; keep small parts away from young children."
+    },
+    {
+      "id": 49,
+      "title": "Accessible craft-tool holder",
+      "category": "3D print & physical fixes",
+      "description": "Make a stable organiser to keep pencils or brushes upright and easy to reach.",
+      "format": "3D print",
+      "effort": "Project",
+      "prompt": "Design a broad-base holder with adjustable slots and rounded corners for measured tools.",
+      "safety": "Test and discuss fit with the user; not a medical device."
+    },
+    {
+      "id": 50,
+      "title": "Photo-based part measuring helper",
+      "category": "3D print & physical fixes",
+      "description": "Create a guide that helps identify approximate non-critical object dimensions from reference images.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a local-only reference-ruler image tool that asks me to verify all measurements manually.",
+      "safety": "Never assume photographic measurements are reliable for safety-critical fit."
+    },
+    {
+      "id": 51,
+      "title": "Personal desk reset assistant",
+      "category": "Everyday life & organisation",
+      "description": "Create a guide that breaks year-end desk organisation into short steps.",
+      "format": "Agent",
+      "effort": "Quick",
+      "prompt": "Act as a desk reset guide: ask me what I need to keep, then suggest manageable steps without moving or deleting files.",
+      "safety": "Keep private papers and files out of shared prompts."
+    },
+    {
+      "id": 52,
+      "title": "Home inventory organiser",
+      "category": "Everyday life & organisation",
+      "description": "Create a searchable catalogue of belongings and optional receipt references.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a local inventory with category, description, purchase date and optional user-entered value.",
+      "safety": "Avoid storing full card numbers, addresses or public inventories."
+    },
+    {
+      "id": 53,
+      "title": "Recurring task reminder",
+      "category": "Everyday life & organisation",
+      "description": "Create a simple reminder tool for their chosen routine tasks.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a customisable reminder checklist with user-set recurrence and easy disable controls.",
+      "safety": "Ask before adding notifications; avoid collection of location data."
+    },
+    {
+      "id": 54,
+      "title": "Shared shopping list",
+      "category": "Everyday life & organisation",
+      "description": "Create an editable list organised by aisle or category for their household.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Make an offline-first shopping list sorted by category, with quantities and a manual sync export.",
+      "safety": "Do not expose purchases in a shared public link."
+    },
+    {
+      "id": 55,
+      "title": "Digital paperwork organiser",
+      "category": "Everyday life & organisation",
+      "description": "Help them sort copies of documents into clearly named folders.",
+      "format": "Agent",
+      "effort": "Project",
+      "prompt": "Suggest a local folder structure and safe rename plan; preview changes without editing originals.",
+      "safety": "Never send private documents to an agent without approval."
+    },
+    {
+      "id": 56,
+      "title": "Decision comparison board",
+      "category": "Everyday life & organisation",
+      "description": "Build a simple comparison canvas for everyday choices such as chairs or printers.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create an editable comparison board with criteria, priorities and transparent scoring.",
+      "safety": "Show uncertainties; avoid financial or medical advice."
+    },
+    {
+      "id": 57,
+      "title": "Warranty tracker",
+      "category": "Everyday life & organisation",
+      "description": "Organise appliance and equipment warranty expiration dates and user-provided documents.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a private tracker for purchase date, warranty dates, reminders and support links.",
+      "safety": "Do not expose serial numbers, receipts or account credentials."
+    },
+    {
+      "id": 58,
+      "title": "Year-in-review scrapbook",
+      "category": "Everyday life & organisation",
+      "description": "Help organise highlights, lessons and intentions in a printable template.",
+      "format": "Book",
+      "effort": "Quick",
+      "prompt": "Make a year-review journal with optional prompts and room for photos and notes.",
+      "safety": "Let the owner keep sensitive reflections private."
+    },
+    {
+      "id": 59,
+      "title": "Personal skill planner",
+      "category": "Everyday life & organisation",
+      "description": "Create a realistic learning schedule for any hobby or skill they want to practise.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Ask about existing skill, available time and goals, then draft a flexible four-week practice plan.",
+      "safety": "Avoid pressure and let the recipient choose the pace."
+    },
+    {
+      "id": 60,
+      "title": "Digital gift voucher",
+      "category": "Everyday life & organisation",
+      "description": "Create a printable voucher for practical support, such as helping rearrange a study.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Make a personalised voucher for [agreed helpful activity] with simple terms and space to choose a date.",
+      "safety": "Agree the gift recipient's preferences; no fake commercial vouchers."
+    },
+    {
+      "id": 61,
+      "title": "Meeting-notes formatter",
+      "category": "Work & productivity",
+      "description": "Convert approved rough notes into clear decisions and action items.",
+      "format": "Agent",
+      "effort": "Quick",
+      "prompt": "Organise these sample meeting notes into decisions, actions, owners and open questions. Flag ambiguity.",
+      "safety": "Get authorisation; use synthetic notes when practising."
+    },
+    {
+      "id": 62,
+      "title": "Spreadsheet formula helper",
+      "category": "Work & productivity",
+      "description": "Design a tool that explains everyday spreadsheet formulas from examples.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a formula tutor that shows a worked example and editable sample data.",
+      "safety": "Test formulas and use fictitious business records."
+    },
+    {
+      "id": 63,
+      "title": "Personal reading digest",
+      "category": "Work & productivity",
+      "description": "Create an assistant that summarises chosen public articles into a weekly reading list.",
+      "format": "Agent",
+      "effort": "Project",
+      "prompt": "Summarise these authorised links briefly, include source links and note what you could not access.",
+      "safety": "Do not reproduce full copyrighted articles or send automatically."
+    },
+    {
+      "id": 64,
+      "title": "Reusable email template pack",
+      "category": "Work & productivity",
+      "description": "Draft everyday templates adapted to someone's recurring work tasks.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Create concise editable email templates for [scenarios], with placeholders for personalisation.",
+      "safety": "Review every email before sending and never autofill confidential details."
+    },
+    {
+      "id": 65,
+      "title": "Task handover checklist",
+      "category": "Work & productivity",
+      "description": "Design a tidy year-end handover page that reduces confusion when someone is away.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Turn these public sample tasks into a handover: status, owner, next action and one escalation point.",
+      "safety": "Store only authorised information and avoid credentials."
+    },
+    {
+      "id": 66,
+      "title": "Personal focus timer",
+      "category": "Work & productivity",
+      "description": "Build a distraction-free timer with adjustable work and rest intervals.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create a simple offline focus timer with user-editable durations and optional sound.",
+      "safety": "Do not track productivity secretly."
+    },
+    {
+      "id": 67,
+      "title": "Document consistency checker",
+      "category": "Work & productivity",
+      "description": "Surface inconsistent headings, abbreviations and terminology in approved text.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a local-first checker that suggests inconsistencies without automatically changing the document.",
+      "safety": "Use authorised test text; review every suggestion."
+    },
+    {
+      "id": 68,
+      "title": "Presentation rehearsal coach",
+      "category": "Work & productivity",
+      "description": "Create question prompts and a private checklist for rehearsing a planned talk.",
+      "format": "Agent",
+      "effort": "Quick",
+      "prompt": "Review this approved talk outline and propose audience questions, concise talking points and timing checkpoints.",
+      "safety": "Do not upload confidential content or record a speaker without consent."
+    },
+    {
+      "id": 69,
+      "title": "Project milestone visualiser",
+      "category": "Work & productivity",
+      "description": "Build a lightweight visual tool that displays dependencies and editable milestones.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create an editable timeline with task dependencies, dates and a clear export.",
+      "safety": "Don't connect to workplace systems without authorisation."
+    },
+    {
+      "id": 70,
+      "title": "Personal work glossary",
+      "category": "Work & productivity",
+      "description": "Create a searchable dictionary of team-approved terms and frequently asked questions.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Make a private searchable glossary from these approved entries; distinguish unresolved definitions.",
+      "safety": "Do not expose internal terminology or fabricate definitions."
+    },
+    {
+      "id": 71,
+      "title": "Menu design kit",
+      "category": "Small businesses & community",
+      "description": "Give a small café or food vendor editable menu layouts and QR menus.",
+      "format": "Digital",
+      "effort": "Quick",
+      "prompt": "Design an accessible editable menu based only on approved names, prices and ingredients.",
+      "safety": "Owner must verify prices and allergens."
+    },
+    {
+      "id": 72,
+      "title": "Simple stock counter",
+      "category": "Small businesses & community",
+      "description": "Build an easy inventory-counting tool for a shop's non-sensitive product list.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a local inventory counter with manual reconciliation, totals and CSV export using dummy products.",
+      "safety": "Have the owner test before importing live stock."
+    },
+    {
+      "id": 73,
+      "title": "Customer FAQ draft",
+      "category": "Small businesses & community",
+      "description": "Prepare a fact-checked customer-help page covering opening hours, returns and common questions.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Draft an FAQ solely from these owner-approved policies and clearly flag gaps.",
+      "safety": "Never invent terms or give unapproved commitments."
+    },
+    {
+      "id": 74,
+      "title": "Quote template tool",
+      "category": "Small businesses & community",
+      "description": "Generate a draft quote with itemised quantities, editable rates and a review screen.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build an editable quote generator using invented test clients and transparent calculations, without payment processing.",
+      "safety": "Owner verifies totals, tax treatment and terms before sharing."
+    },
+    {
+      "id": 75,
+      "title": "Local maker product photography pack",
+      "category": "Small businesses & community",
+      "description": "Create styling concepts and captions for authentic product photos.",
+      "format": "Digital",
+      "effort": "Quick",
+      "prompt": "Suggest a shot list, plain backgrounds and accurate captions for these approved product photos.",
+      "safety": "Do not alter the appearance of goods misleadingly."
+    },
+    {
+      "id": 76,
+      "title": "Volunteer rota organiser",
+      "category": "Small businesses & community",
+      "description": "Make a simple opt-in schedule for community volunteers.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create an editable rota with availability, role preference and CSV export, using fictional volunteers.",
+      "safety": "Limit access to contact details and allow removal."
+    },
+    {
+      "id": 77,
+      "title": "Donation thank-you card kit",
+      "category": "Small businesses & community",
+      "description": "Create thank-you cards and message templates for a community organisation.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design a set of original thank-you cards and short inclusive messages for approved community uses.",
+      "safety": "Don't include private donor names without permission."
+    },
+    {
+      "id": 78,
+      "title": "Community noticeboard",
+      "category": "Small businesses & community",
+      "description": "Build a small moderator-controlled page for public local events and opportunities.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Make a searchable noticeboard with manually approved posts, expiry dates and accessible design.",
+      "safety": "Publish only verified information; avoid personal home addresses."
+    },
+    {
+      "id": 79,
+      "title": "Social post draft assistant",
+      "category": "Small businesses & community",
+      "description": "Draft a week of factual promotional posts from an owner's instructions.",
+      "format": "Agent",
+      "effort": "Quick",
+      "prompt": "Generate seven posts from supplied facts, with editable captions and alt-text suggestions.",
+      "safety": "Avoid fake testimonials, misleading product claims or auto-posting."
+    },
+    {
+      "id": 80,
+      "title": "Small-business signage pack",
+      "category": "Small businesses & community",
+      "description": "Design consistent opening-hours, directions and welcome signs.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create clear sign templates with high contrast, large type and editable text for a small shop.",
+      "safety": "Owner checks spelling, hours, and accessibility before printing."
+    },
+    {
+      "id": 81,
+      "title": "Large-print family contact card",
+      "category": "Accessibility & inclusion",
+      "description": "Make an easily readable emergency-contact-style card with verified, user-approved contacts.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design a printable large-type contact card with manual entry and generous spacing.",
+      "safety": "Keep it private; do not publish personal phone numbers."
+    },
+    {
+      "id": 82,
+      "title": "Plain-language instruction cards",
+      "category": "Accessibility & inclusion",
+      "description": "Rewrite approved instructions into short numbered steps with readable illustrations.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Turn these non-hazardous instructions into plain-language and large-print cards; preserve all required cautions.",
+      "safety": "Have the owner verify meaning and never replace specialist instructions."
+    },
+    {
+      "id": 83,
+      "title": "Accessible family website",
+      "category": "Accessibility & inclusion",
+      "description": "Build a private page with photos, announcements and large keyboard-friendly controls.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a private accessible family page with keyboard navigation, contrast and alt text.",
+      "safety": "Use access controls and permission for media."
+    },
+    {
+      "id": 84,
+      "title": "Audio version of personal notes",
+      "category": "Accessibility & inclusion",
+      "description": "Make an audio recording of a recipient's own or authorised text.",
+      "format": "Audio",
+      "effort": "Quick",
+      "prompt": "Narrate this approved text in a natural licensed voice at an adjustable listening pace.",
+      "safety": "Avoid unauthorised voice cloning and copyrighted text."
+    },
+    {
+      "id": 85,
+      "title": "Readable recipe display",
+      "category": "Accessibility & inclusion",
+      "description": "Create a big-text, hands-free-friendly recipe viewer for family-approved recipes.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build a simple viewer with large controls, step-by-step navigation and no mic access.",
+      "safety": "Verify recipe details; avoid medical or allergy recommendations."
+    },
+    {
+      "id": 86,
+      "title": "Accessible digital memory gallery",
+      "category": "Accessibility & inclusion",
+      "description": "Build a gallery with descriptive alt text and clear navigation controls.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a local gallery with manually reviewable image descriptions and keyboard navigation.",
+      "safety": "Use only consented images; avoid speculative descriptions of people."
+    },
+    {
+      "id": 87,
+      "title": "Visual everyday checklist",
+      "category": "Accessibility & inclusion",
+      "description": "Design a configurable visual checklist for someone who prefers pictures to text.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Create editable illustrated step cards for [routine] with consistent icons and concise labels.",
+      "safety": "Let the recipient choose meaningful icons and the task sequence."
+    },
+    {
+      "id": 88,
+      "title": "Custom high-contrast labels",
+      "category": "Accessibility & inclusion",
+      "description": "Create large, legible labels for frequently used non-hazardous storage items.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Generate clear editable labels with strong contrast, text and simple icons.",
+      "safety": "Never change or cover medicine or hazard warning labels."
+    },
+    {
+      "id": 89,
+      "title": "Captioned family video",
+      "category": "Accessibility & inclusion",
+      "description": "Create reviewable subtitles for a family-approved video.",
+      "format": "Video",
+      "effort": "Quick",
+      "prompt": "Generate time-coded subtitles, identify speakers only as approved and flag uncertain transcription.",
+      "safety": "Review captions for accuracy and secure the original footage."
+    },
+    {
+      "id": 90,
+      "title": "Multilingual welcome sheets",
+      "category": "Accessibility & inclusion",
+      "description": "Design short multilingual guides for visitors to a family or community event.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Translate this approved welcome information into [languages] and make parallel readable columns.",
+      "safety": "Ask fluent speakers to verify every translation."
+    },
+    {
+      "id": 91,
+      "title": "Family heritage guide",
+      "category": "Travel & local exploration",
+      "description": "Create a curated booklet of neighbourhood history and family-approved memories.",
+      "format": "Book",
+      "effort": "Project",
+      "prompt": "Compile an illustrated guide to [public places] with verified historical references and approved anecdotes.",
+      "safety": "Respect private addresses and cultural knowledge."
+    },
+    {
+      "id": 92,
+      "title": "Personal walking itinerary",
+      "category": "Travel & local exploration",
+      "description": "Plan a daytime sightseeing route around accessible public attractions.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Suggest a flexible route of public sights in [location] with original descriptions and source links.",
+      "safety": "Verify route safety, accessibility, opening times and weather yourself."
+    },
+    {
+      "id": 93,
+      "title": "Trip packing companion",
+      "category": "Travel & local exploration",
+      "description": "Build a checklist based on a destination, duration and chosen activities.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create an editable packing checklist with categories, optional items and bag reminders.",
+      "safety": "Confirm airline rules and specific travel requirements independently."
+    },
+    {
+      "id": 94,
+      "title": "Local phrase cards",
+      "category": "Travel & local exploration",
+      "description": "Prepare useful everyday phrases and cultural etiquette notes for a destination.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design phrase cards for [language] with literal meanings and simple scenarios.",
+      "safety": "Have a fluent speaker verify pronunciation and context."
+    },
+    {
+      "id": 95,
+      "title": "Personalised travel journal",
+      "category": "Travel & local exploration",
+      "description": "Make a printable or offline journal with prompts for recording a trip.",
+      "format": "Book",
+      "effort": "Quick",
+      "prompt": "Design a travel journal with daily note space, map sketches and reflection prompts.",
+      "safety": "Do not publish live travel locations."
+    },
+    {
+      "id": 96,
+      "title": "Caribbean culture quiz trail",
+      "category": "Travel & local exploration",
+      "description": "Create an interactive learning map with questions about islands, history and arts.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Build a map quiz using cited regional sources and balanced island representation.",
+      "safety": "Check cultural facts; avoid stereotypes and unlicensed imagery."
+    },
+    {
+      "id": 97,
+      "title": "Museum companion booklet",
+      "category": "Travel & local exploration",
+      "description": "Create a guide to public exhibits tailored to their favourite topics.",
+      "format": "Guide",
+      "effort": "Quick",
+      "prompt": "Suggest a museum visit outline from official exhibit information, with questions to explore.",
+      "safety": "Verify current exhibits and admission details with the venue."
+    },
+    {
+      "id": 98,
+      "title": "Weekend outing wheel",
+      "category": "Travel & local exploration",
+      "description": "Build a randomised suggestion wheel for recipient-approved local activities.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create a wheel with my list of preferred outings, adjustable budget bands and indoor alternatives.",
+      "safety": "Let the user confirm costs, availability and suitability."
+    },
+    {
+      "id": 99,
+      "title": "Photo scavenger hunt",
+      "category": "Travel & local exploration",
+      "description": "Design a route-independent photo challenge for public themes like shapes, plants or art.",
+      "format": "Game",
+      "effort": "Quick",
+      "prompt": "Create ten photo prompts using publicly visible objects, with optional indoor alternatives.",
+      "safety": "Never require photos of strangers or restricted locations."
+    },
+    {
+      "id": 100,
+      "title": "Road trip conversation cards",
+      "category": "Travel & local exploration",
+      "description": "Design original cards with reflection questions, games and stories for passengers.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Write 30 light-hearted travel conversation prompts for [age range], with a pass option.",
+      "safety": "Avoid topics recipients consider private; drivers should not operate it."
+    },
+    {
+      "id": 101,
+      "title": "Crochet pattern planner",
+      "category": "Hobbies & creativity",
+      "description": "Help a crafter organise a beginner-friendly original pattern outline and yarn estimate.",
+      "format": "Guide",
+      "effort": "Project",
+      "prompt": "Draft an original simple crochet project with terminology, swatch test and yarn notes.",
+      "safety": "Have a skilled crafter check the pattern before gifting."
+    },
+    {
+      "id": 102,
+      "title": "Woodworking cut-list assistant",
+      "category": "Hobbies & creativity",
+      "description": "Plan a small, non-structural decorative wood project from confirmed dimensions.",
+      "format": "Guide",
+      "effort": "Project",
+      "prompt": "Make a cut list and material estimate for a basic decorative desktop object.",
+      "safety": "Have an experienced adult validate measurements and safe tool use."
+    },
+    {
+      "id": 103,
+      "title": "Custom colouring book",
+      "category": "Hobbies & creativity",
+      "description": "Design original outlines inspired by their interests or Caribbean flora and fauna.",
+      "format": "Book",
+      "effort": "Quick",
+      "prompt": "Create 20 clean original colouring pages for [age range] focused on [theme].",
+      "safety": "Avoid protected characters; make pages appropriate for the recipient."
+    },
+    {
+      "id": 104,
+      "title": "Gardening journal",
+      "category": "Hobbies & creativity",
+      "description": "Make an editable journal for planting observations and garden photos.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create a seasonal garden journal with plant labels, observation space and reminders chosen by the user.",
+      "safety": "Verify local planting and toxicity information before acting."
+    },
+    {
+      "id": 105,
+      "title": "Photography prompt deck",
+      "category": "Hobbies & creativity",
+      "description": "Design cards with creative photo challenges tailored to their equipment and ability.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Write 30 original photography prompts across composition, colour and storytelling.",
+      "safety": "Protect subjects' privacy; avoid risky locations."
+    },
+    {
+      "id": 106,
+      "title": "Chess tactics practice board",
+      "category": "Hobbies & creativity",
+      "description": "Build an original puzzle trainer with manually verified sample positions.",
+      "format": "Game",
+      "effort": "Project",
+      "prompt": "Create a legal-move chess practice board with editable puzzles and explanations.",
+      "safety": "Verify positions and solutions with a chess engine or experienced player."
+    },
+    {
+      "id": 107,
+      "title": "Music practice journal",
+      "category": "Hobbies & creativity",
+      "description": "Design a journal for musicians to track exercises and record their own observations.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Make an editable musician's practice log with goals, tempo notes and reflection space.",
+      "safety": "Do not require recordings or reproduce copyrighted scores."
+    },
+    {
+      "id": 108,
+      "title": "Original sewing project cards",
+      "category": "Hobbies & creativity",
+      "description": "Create planning cards for simple fabric crafts and gift bags.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Design simple sewing project cards with measurements, material suggestions and test steps.",
+      "safety": "Verify the pattern and follow equipment safety instructions."
+    },
+    {
+      "id": 109,
+      "title": "Art inspiration generator",
+      "category": "Hobbies & creativity",
+      "description": "Make a local prompt wheel with themes, colour palettes and techniques.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create a random art prompt generator from original themes, palette ideas and technique categories.",
+      "safety": "Do not request copying a living artist's signature style or works."
+    },
+    {
+      "id": 110,
+      "title": "Family dance party cards",
+      "category": "Hobbies & creativity",
+      "description": "Create printable cards with simple original movement games and music themes.",
+      "format": "Game",
+      "effort": "Quick",
+      "prompt": "Design ten seated or standing dance-game prompts with easy alternatives and no scoring pressure.",
+      "safety": "Keep space clear; participants choose movements suited to their abilities."
+    },
+    {
+      "id": 111,
+      "title": "Family cookbook",
+      "category": "Food, garden & pets",
+      "description": "Create a beautiful book of recipes contributed and approved by relatives.",
+      "format": "Book",
+      "effort": "Project",
+      "prompt": "Organise these approved recipes into chapters with exact quantities, author credits and illustrations.",
+      "safety": "Verify ingredients, cooking instructions and allergens; never assume suitability."
+    },
+    {
+      "id": 112,
+      "title": "Pantry-use recipe finder",
+      "category": "Food, garden & pets",
+      "description": "Build a tool that suggests recipes from user-entered ingredients they want to use.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a pantry-to-recipe search using verified recipes and configurable exclusions.",
+      "safety": "Do not recommend unsafe substitutions or claim allergy safety."
+    },
+    {
+      "id": 113,
+      "title": "Meal-prep planner",
+      "category": "Food, garden & pets",
+      "description": "Design an editable cooking schedule for convenient family meals.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Create a practical preparation calendar from my chosen recipes and availability.",
+      "safety": "No dietary targets or restrictions; verify storage and food safety independently."
+    },
+    {
+      "id": 114,
+      "title": "Grocery price notebook",
+      "category": "Food, garden & pets",
+      "description": "Build a simple tool for manually comparing the prices of groceries.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Make an offline price notebook with unit conversions, dates and editable categories.",
+      "safety": "Do not collect payment details; manually confirm prices."
+    },
+    {
+      "id": 115,
+      "title": "Holiday recipe scaling sheet",
+      "category": "Food, garden & pets",
+      "description": "Create a calculator that scales the quantities of a trusted recipe.",
+      "format": "Tool",
+      "effort": "Quick",
+      "prompt": "Build an editable recipe quantity scaler with units, rounding and original recipe comparison.",
+      "safety": "Do not assume cooking temperatures or times scale; verify independently."
+    },
+    {
+      "id": 116,
+      "title": "Garden layout planner",
+      "category": "Food, garden & pets",
+      "description": "Visualise a proposed arrangement of pots or garden beds.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Build an editable grid with pot sizes, paths, labels and manual layout controls.",
+      "safety": "Check actual plant suitability, toxicity and local growing guidance."
+    },
+    {
+      "id": 117,
+      "title": "Plant photo journal",
+      "category": "Food, garden & pets",
+      "description": "Build a private tool to log photos, observations and care reminders they choose.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create a local photo diary with plant nicknames, notes and user-set reminders.",
+      "safety": "Do not diagnose plant toxicity or recommend dangerous pesticide use."
+    },
+    {
+      "id": 118,
+      "title": "Pet keepsake scrapbook",
+      "category": "Food, garden & pets",
+      "description": "Design a photo collection of favourite pet moments and a record of funny stories.",
+      "format": "Book",
+      "effort": "Quick",
+      "prompt": "Arrange approved pet photos and anecdotes into an illustrated private scrapbook.",
+      "safety": "Avoid uploading pictures of people without permission."
+    },
+    {
+      "id": 119,
+      "title": "Pet-sitter instruction sheet",
+      "category": "Food, garden & pets",
+      "description": "Create a clear printable sheet of owner-verified pet routines and vet contact details.",
+      "format": "Print",
+      "effort": "Quick",
+      "prompt": "Format my verified pet instructions into feeding, routines, contact and notes sections without adding advice.",
+      "safety": "Owner verifies care instructions and keeps contacts private."
+    },
+    {
+      "id": 120,
+      "title": "Garden seed exchange tracker",
+      "category": "Food, garden & pets",
+      "description": "Build an opt-in spreadsheet or mini-tool cataloguing permitted community seed exchanges.",
+      "format": "Tool",
+      "effort": "Project",
+      "prompt": "Create an editable tracker of offered seeds, dates, quantities and confirmed collection details.",
+      "safety": "Follow applicable biosecurity rules and avoid spreading invasive species."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Canva — AI sticker generator",
+      "url": "https://www.canva.com/ai-sticker-generator/",
+      "note": "Text-to-image sticker designs for digital use or printing."
+    },
+    {
+      "title": "Canva — Personalised Christmas gifts",
+      "url": "https://www.canva.com/print/personalized-christmas-gifts/",
+      "note": "Examples include AI-assisted cards, custom calendars, mugs, shirts and photo books."
+    },
+    {
+      "title": "Suno — Create a Christmas song",
+      "url": "https://christmas.suno.com/",
+      "note": "A holiday campaign inviting people to make original songs for loved ones."
+    },
+    {
+      "title": "Google — Create personal illustrated storybooks",
+      "url": "https://blog.google/products-and-platforms/products/gemini/storybooks/",
+      "note": "Personalised stories with illustrations and read-aloud narration."
+    },
+    {
+      "title": "Bambu Lab — MakerLab experiments",
+      "url": "https://blog.bambulab.com/new-launch-of-makerlab-experiments/",
+      "note": "Examples of easy personalisation of printed signs, vases and pixel art, plus experimental AI scanning."
+    },
+    {
+      "title": "Bambu Lab community — Make My Lithophane",
+      "url": "https://forum.bambulab.com/t/join-the-make-my-lithophane-beta-and-bring-your-photos-to-life/90673",
+      "note": "Community-requested tool that turns a photo into a printable light-transmitting image."
+    },
+    {
+      "title": "Printables — Customisable Christmas ornament by Tmwa11",
+      "url": "https://www.printables.com/model/90678-customizable-christmas-ornament",
+      "note": "A maker shares a personal decorative print created as gifts for family and friends; AI can help customise or model an original alternative."
+    },
+    {
+      "title": "Lisa’s Lens — I Vibe Coded My Husband’s Birthday Present",
+      "url": "https://lisaqiyali.substack.com/p/i-vibe-coded-my-husbands-birthday",
+      "note": "A first-person account of using Cursor to build an interactive experience for one recipient."
+    },
+    {
+      "title": "TechRadar — Vibe code a gift this Christmas",
+      "url": "https://www.techradar.com/pro/website-hosting/vibe-code-a-gift-this-christmas-my-helpful-guide-for-last-minute-crafting",
+      "note": "The writer used Claude to make a chess application as a gift."
+    },
+    {
+      "title": "Base44 — Gift My Book case study",
+      "url": "https://base44.com/blog/base44-case-study-gift-my-book",
+      "note": "An AI-built service for individualised humorous books."
+    },
+    {
+      "title": "Google — Gemini holiday trends and prompts (December 2026)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "note": "Google describes people using Gemini for gift ideas, travel plans and holiday cooking tasks."
+    },
+    {
+      "title": "OWASP — Top 10 web application security risks",
+      "url": "https://owasp.org/projects/Top-ten",
+      "note": "Use as a security awareness reference for building and reviewing tools."
+    },
+    {
+      "title": "GitHub Docs — Licensing a repository",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+      "note": "Check the licence before copying, modifying or distributing code or assets from someone else's repository."
+    },
+    {
+      "title": "OpenSSF — Scorecard",
+      "url": "https://scorecard.dev/",
+      "note": "Check open-source security practices. A good score is not a guarantee of safety."
+    },
+    {
+      "title": "GitHub Docs — Dependabot alerts",
+      "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts",
+      "note": "Dependency alerts can flag known vulnerabilities; use alongside human inspection."
+    },
+    {
+      "title": "OpenAI Developers — Build skills",
+      "url": "https://developers.openai.com/plugins/build/skills",
+      "note": "Create your own workflow skill by describing the goal, steps, permitted tools and desired output."
+    }
+  ]
+}
