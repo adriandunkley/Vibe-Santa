@@ -2,6 +2,8 @@
 
 Vibe Santa is a way to give an individual or a small business a useful solution built with AI. You can run it on your own, as a family, in a workplace, in a school with adult supervision, or through a community group. The person receiving the gift should decide what they need and whether to use the result.
 
+Before building, read the [Christmas safety checklist](SAFETY.md). Review any repository or AI skill before using it, or [build your own skill with AI](SAFETY.md#build-your-own-skill-with-ai). Need inspiration? Browse [120 gift ideas and prompt starters](AI-GIFT-IDEAS.md).
+
 ## 1. Set up your event
 
 Choose an organiser, a delivery date and the people you want to help. Decide how many wishes you can realistically complete. Agree on the available time and money; a gift that has ongoing costs is not free for its recipient. Set a simple rule: a creator should deliver one useful, testable outcome, not an ambitious platform that the recipient cannot maintain.
